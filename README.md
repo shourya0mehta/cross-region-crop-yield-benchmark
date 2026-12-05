@@ -164,23 +164,6 @@ on rerun. Exact commands are at the end of
     training/   leave-one-region-out evaluation, support-size sweep, shift analysis, tables, figures
     results/    per-seed results, figures, and FINDINGS.md (extended analysis and run commands)
 
-## Limitations
-
-- Results cover U.S. corn from 2017 to 2022 with tabular climate features
-  only, without satellite or foundation-model inputs.
-- The task is retrospective. Local labels are sampled county-years and the
-  weather covers the full season, so no claim is made about in-season
-  forecasting.
-- The 22 held-out folds come from three overlapping maps of the same data,
-  so the association results are correlational and the folds are not
-  independent.
-- Within-region R² and transfer R² share each region's yield variance,
-  which makes part of their correlation mechanical. The efficiency ratio
-  above is the paper's check on this.
-- Matching the 32 local labels does not equalize architecture or
-  pre-training (MAML trains on region-balanced episodes, the MLP on pooled
-  rows), so the CCPA comparison is between systems.
-
 ## References
 
 - Heimlich, R. *Farm Resource Regions.* USDA ERS Agricultural Information
